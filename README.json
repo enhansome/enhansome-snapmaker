@@ -1321,7 +1321,7 @@
                 "open_issues": 1,
                 "owner": "ezeitoun",
                 "repo": "SnapCon",
-                "stars": 20,
+                "stars": 19,
                 "topics": []
               },
               "title": "SnapCon - U1 Print Farm Management Solution",
@@ -1393,7 +1393,7 @@
                 "open_issues": 0,
                 "owner": "sentientstardust-dev",
                 "repo": "OrcaSlicer-ImageMap",
-                "stars": 159,
+                "stars": 160,
                 "topics": []
               },
               "title": "OrcaSlicer-ImageMap - Print an image using Overhang Modulation tech (vertical hueforge)",
@@ -1432,10 +1432,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-24T13:48:23Z",
-                "open_issues": 185,
+                "open_issues": 186,
                 "owner": "Donkie",
                 "repo": "Spoolman",
-                "stars": 3094,
+                "stars": 3102,
                 "topics": [
                   "3d-printing",
                   "database",
@@ -1500,7 +1500,7 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-27T13:28:38Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "decay71",
                 "repo": "multiACE",
                 "stars": 229,
@@ -1524,7 +1524,7 @@
                 "open_issues": 0,
                 "owner": "decay71",
                 "repo": "mUlt1ACE",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "title": "mUlt1ACE - use multiple AcePRO units with Snapmaker U1",
@@ -1746,7 +1746,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:07:11.274Z",
+    "last_updated": "2026-11-28T22:30:47.402Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of things that help you make something awesome with Snapmaker machines.",

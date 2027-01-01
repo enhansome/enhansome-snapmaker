@@ -135,8 +135,8 @@
                 "id": 1261190178,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T12:09:35Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T19:11:24Z",
+                "open_issues": 5,
                 "owner": "tommasobbianchi",
                 "repo": "Orca-Cad",
                 "stars": 65,
@@ -181,7 +181,7 @@
                 "open_issues": 18,
                 "owner": "5axes",
                 "repo": "Calibration-Shapes",
-                "stars": 369,
+                "stars": 368,
                 "topics": [
                   "cura",
                   "cura-plugin",
@@ -248,7 +248,7 @@
                 "open_issues": 19,
                 "owner": "nevermore3d",
                 "repo": "Nevermore_Micro",
-                "stars": 1638,
+                "stars": 1647,
                 "topics": []
               },
               "title": "DIY Fumes Filtration system - NeverMore",
@@ -339,7 +339,7 @@
                 "open_issues": 0,
                 "owner": "bleeptrack",
                 "repo": "fr0zen-system-laser",
-                "stars": 21,
+                "stars": 22,
                 "topics": []
               },
               "title": "Snowflakes generator",
@@ -425,8 +425,8 @@
                 "id": 1261190178,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T12:09:35Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T19:11:24Z",
+                "open_issues": 5,
                 "owner": "tommasobbianchi",
                 "repo": "Orca-Cad",
                 "stars": 65,
@@ -471,7 +471,7 @@
                 "open_issues": 18,
                 "owner": "5axes",
                 "repo": "Calibration-Shapes",
-                "stars": 369,
+                "stars": 368,
                 "topics": [
                   "cura",
                   "cura-plugin",
@@ -517,7 +517,7 @@
                 "open_issues": 19,
                 "owner": "nevermore3d",
                 "repo": "Nevermore_Micro",
-                "stars": 1638,
+                "stars": 1647,
                 "topics": []
               },
               "title": "DIY Fumes Filtration system - NeverMore",
@@ -572,7 +572,7 @@
                 "open_issues": 0,
                 "owner": "bleeptrack",
                 "repo": "fr0zen-system-laser",
-                "stars": 21,
+                "stars": 22,
                 "topics": []
               },
               "title": "Snowflakes generator",
@@ -606,7 +606,7 @@
                 "open_issues": 0,
                 "owner": "christopz",
                 "repo": "snapmakerstiffy",
-                "stars": 20,
+                "stars": 21,
                 "topics": []
               },
               "title": "Snapmaker Stiffy Kit by CTZcnc",
@@ -627,7 +627,7 @@
                 "open_issues": 7,
                 "owner": "nunorvoliveira",
                 "repo": "snapmaker-2.0",
-                "stars": 59,
+                "stars": 60,
                 "topics": [
                   "a150",
                   "a250",
@@ -684,10 +684,10 @@
                 "language": "Component Pascal",
                 "license": null,
                 "last_commit": "2024-05-02T17:50:22Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "Snapmaker",
                 "repo": "snapmaker_cnc_post_process",
-                "stars": 52,
+                "stars": 53,
                 "topics": [
                   "3d-printing",
                   "snapmaker"
@@ -795,7 +795,7 @@
                 "open_issues": 0,
                 "owner": "tommy-vaux",
                 "repo": "Snapmaker_2_PCB_Milling_Process",
-                "stars": 13,
+                "stars": 14,
                 "topics": [
                   "cnc",
                   "cnc-machine",
@@ -873,8 +873,8 @@
                 "id": 1261190178,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T12:09:35Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T19:11:24Z",
+                "open_issues": 5,
                 "owner": "tommasobbianchi",
                 "repo": "Orca-Cad",
                 "stars": 65,
@@ -982,7 +982,7 @@
                 "open_issues": 18,
                 "owner": "5axes",
                 "repo": "Calibration-Shapes",
-                "stars": 369,
+                "stars": 368,
                 "topics": [
                   "cura",
                   "cura-plugin",
@@ -1049,7 +1049,7 @@
                 "open_issues": 0,
                 "owner": "shurushetr",
                 "repo": "3DChameleon_Snapmaker_2.0",
-                "stars": 4,
+                "stars": 5,
                 "topics": []
               },
               "title": "3D Chameleon for multicolor prints with Snapmaker 2.0 and single extruder",
@@ -1112,7 +1112,7 @@
                 "open_issues": 19,
                 "owner": "nevermore3d",
                 "repo": "Nevermore_Micro",
-                "stars": 1638,
+                "stars": 1647,
                 "topics": []
               },
               "title": "DIY Fumes Filtration system - NeverMore",
@@ -1245,7 +1245,7 @@
                 "open_issues": 0,
                 "owner": "bleeptrack",
                 "repo": "fr0zen-system-laser",
-                "stars": 21,
+                "stars": 22,
                 "topics": []
               },
               "title": "Snowflakes generator",
@@ -1297,10 +1297,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T14:16:15Z",
-                "open_issues": 5,
+                "open_issues": 10,
                 "owner": "jarczakpawel",
                 "repo": "BMCU-Klipper",
-                "stars": 91,
+                "stars": 107,
                 "topics": []
               },
               "title": "BMCU-Klipper - Snapmaker U1",
@@ -1317,11 +1317,11 @@
                 "id": 1292919153,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T05:26:53Z",
+                "last_commit": "2026-12-26T11:38:07Z",
                 "open_issues": 1,
                 "owner": "ezeitoun",
                 "repo": "SnapCon",
-                "stars": 20,
+                "stars": 24,
                 "topics": []
               },
               "title": "SnapCon - U1 Print Farm Management Solution",
@@ -1339,10 +1339,10 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-16T17:48:31Z",
-                "open_issues": 9,
+                "open_issues": 13,
                 "owner": "jiyang1018",
                 "repo": "FOrcaSlicer",
-                "stars": 64,
+                "stars": 74,
                 "topics": [
                   "3d-printing",
                   "3d-printing-slicer",
@@ -1368,8 +1368,8 @@
                 "id": 1261190178,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T12:09:35Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T19:11:24Z",
+                "open_issues": 5,
                 "owner": "tommasobbianchi",
                 "repo": "Orca-Cad",
                 "stars": 65,
@@ -1393,7 +1393,7 @@
                 "open_issues": 0,
                 "owner": "sentientstardust-dev",
                 "repo": "OrcaSlicer-ImageMap",
-                "stars": 160,
+                "stars": 162,
                 "topics": []
               },
               "title": "OrcaSlicer-ImageMap - Print an image using Overhang Modulation tech (vertical hueforge)",
@@ -1414,7 +1414,7 @@
                 "open_issues": 3,
                 "owner": "WilliamTheMaker",
                 "repo": "BuildMyOwnBlackBox_for_Snapmaker_U1",
-                "stars": 19,
+                "stars": 21,
                 "topics": []
               },
               "title": "Black Box Dual PWM Fan Mod",
@@ -1431,11 +1431,11 @@
                 "id": 622237147,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T18:57:02Z",
-                "open_issues": 187,
+                "last_commit": "2027-01-01T10:31:23Z",
+                "open_issues": 240,
                 "owner": "Donkie",
                 "repo": "Spoolman",
-                "stars": 3121,
+                "stars": 3268,
                 "topics": [
                   "3d-printing",
                   "database",
@@ -1457,11 +1457,11 @@
                 "id": 1195808639,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-07-30T01:23:56Z",
+                "last_commit": "2027-01-01T22:04:37Z",
                 "open_issues": 0,
                 "owner": "rtwfroody",
                 "repo": "ditherforge",
-                "stars": 58,
+                "stars": 62,
                 "topics": []
               },
               "title": "DitherForge - Convert textured 3D models into multi-color 3D-printable files for multi-filament printers.",
@@ -1494,16 +1494,16 @@
               "node_type": "item",
               "repo_info": {
                 "archived": false,
-                "description": "multiACE+ multi MMU integration for Snapmaker U1 -  Version 1.97  up to 4 MMU (ACE, ACE2, CFS nano) 16colors,  Web UI, Web Preflight, Quad Refill, Spool management, Parked Swaps, Tipforming. RFID read + write, Fluidd integrations as cam.   See section Reliability on:",
+                "description": "multiACE+ multi MMU integration for Snapmaker U1 -  Version 2.00  up to 4 MMU (ACE, ACE2, CFS nano) 16colors,  Web UI, Web Preflight, Quad Refill, Spool management, Parked Swaps, Tipforming. RFID read + write, Fluidd integrations as cam.   See section Reliability on:",
                 "homepage": "https://postapocalyptic-diy.com/multiace",
                 "id": 1193438419,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T13:06:42Z",
-                "open_issues": 19,
+                "last_commit": "2026-12-30T09:28:33Z",
+                "open_issues": 9,
                 "owner": "decay71",
                 "repo": "multiACE",
-                "stars": 235,
+                "stars": 280,
                 "topics": []
               },
               "title": "multiACE",
@@ -1524,7 +1524,7 @@
                 "open_issues": 0,
                 "owner": "decay71",
                 "repo": "mUlt1ACE",
-                "stars": 17,
+                "stars": 16,
                 "topics": []
               },
               "title": "mUlt1ACE - use multiple AcePRO units with Snapmaker U1",
@@ -1545,7 +1545,7 @@
                 "open_issues": 1,
                 "owner": "Snapmaker-U1-Extended-Firmware",
                 "repo": "Snapmaker-U1-Research",
-                "stars": 11,
+                "stars": 10,
                 "topics": []
               },
               "title": "Snapmaker U1 - Research Documentation",
@@ -1566,7 +1566,7 @@
                 "open_issues": 12,
                 "owner": "BlackFrogKok",
                 "repo": "SnapAce",
-                "stars": 91,
+                "stars": 89,
                 "topics": []
               },
               "title": "SnapACE - Anycubic ACE PRO with the Snapmaker U1",
@@ -1584,10 +1584,10 @@
                 "language": "HTML",
                 "license": "GPL-3.0",
                 "last_commit": "2026-04-07T20:41:00Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "josuanbn",
                 "repo": "bl2u1",
-                "stars": 83,
+                "stars": 87,
                 "topics": []
               },
               "title": "Convert 3MF files from Bambu format to Snapmaker Orca format for U1",
@@ -1608,7 +1608,7 @@
                 "open_issues": 18,
                 "owner": "5axes",
                 "repo": "Calibration-Shapes",
-                "stars": 369,
+                "stars": 368,
                 "topics": [
                   "cura",
                   "cura-plugin",
@@ -1672,10 +1672,10 @@
                 "language": "C++",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-06T18:12:28Z",
-                "open_issues": 47,
+                "open_issues": 48,
                 "owner": "ratdoux",
                 "repo": "OrcaSlicer-FullSpectrum",
-                "stars": 781,
+                "stars": 789,
                 "topics": []
               },
               "title": "Full Spectrum layer blending with OrcaSlicer Fork",
@@ -1696,7 +1696,7 @@
                 "open_issues": 19,
                 "owner": "nevermore3d",
                 "repo": "Nevermore_Micro",
-                "stars": 1638,
+                "stars": 1647,
                 "topics": []
               },
               "title": "DIY Fumes Filtration system - NeverMore",
@@ -1717,7 +1717,7 @@
           "children": [
             {
               "children": [],
-              "description": "Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...\nContent Author: BlinkingSun | Added: 2026-11-23\nTags: BEGINNER, FREE, UNIVERSAL, ONLINE TOOL, UNOFFICIAL, Converter",
+              "description": "Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...\nContent Author: BlinkingSun | Added: 2026-11-23\nTags: BEGINNER, FREE, UNIVERSAL, FDM, CNC, ONLINE TOOL, UNOFFICIAL, Converter",
               "node_type": "item",
               "repo_info": {
                 "archived": false,
@@ -1730,7 +1730,7 @@
                 "open_issues": 2,
                 "owner": "BlinkingSun",
                 "repo": "stl2step",
-                "stars": 387,
+                "stars": 400,
                 "topics": []
               },
               "title": "STL2STEP converter - Universal STL (mesh) to STEP (B-Rep solid) conversion engine.",
@@ -1739,32 +1739,86 @@
           ],
           "description": null,
           "node_type": "group",
-          "title": "General"
+          "title": "CNC"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "description": "A worked quote for a 21-piece FDM order, with a free two-page PDF and a Python checker. Use slicer weights and times to account for partial plates, expected reprints, labor and order fees. The example shows break-even and target prices. No printer connection, sign-in or customer STL upload is required. We wrote the guide at Benchfold Studio. The README discloses our optional paid spreadsheet.\nContent Author: Benchfold Studio | Added: 2026-12-27\nTags: BEGINNER, FREE, UNIVERSAL, FDM, ARTICLE, DOWNLOAD, UNOFFICIAL, Print Farm Management, Quoting, Cost Estimation",
+              "node_type": "item",
+              "repo_info": {
+                "archived": false,
+                "description": "A free worked example and Python checker for quoting multi-part FDM 3D print orders.",
+                "homepage": null,
+                "id": 1481676007,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-03T05:12:32Z",
+                "open_issues": 0,
+                "owner": "masa2codex",
+                "repo": "fdm-quote-worked-example",
+                "stars": 0,
+                "topics": [
+                  "3d-printing",
+                  "cost-estimation",
+                  "fdm",
+                  "print-farm"
+                ]
+              },
+              "title": "How to quote a multi-part FDM print order (worked example and offline checker)",
+              "first_seen": "2027-01-01T22:21:33.799Z"
+            },
+            {
+              "children": [],
+              "description": "Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...\nContent Author: BlinkingSun | Added: 2026-11-23\nTags: BEGINNER, FREE, UNIVERSAL, FDM, CNC, ONLINE TOOL, UNOFFICIAL, Converter",
+              "node_type": "item",
+              "repo_info": {
+                "archived": false,
+                "description": "Universal STL (mesh) to STEP (B-Rep solid) conversion engine — C++ library + CLI, cross-platform, OpenCASCADE-based.",
+                "homepage": null,
+                "id": 1289583443,
+                "language": "C++",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-10T19:34:02Z",
+                "open_issues": 2,
+                "owner": "BlinkingSun",
+                "repo": "stl2step",
+                "stars": 400,
+                "topics": []
+              },
+              "title": "STL2STEP converter - Universal STL (mesh) to STEP (B-Rep solid) conversion engine.",
+              "first_seen": "2026-11-24T02:57:28.579Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "FDM"
         }
       ],
       "title": "UNIVERSAL"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:58:22.532Z",
+    "last_updated": "2027-01-01T22:21:33.799Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of things that help you make something awesome with Snapmaker machines.",
       "homepage": null,
       "id": 639871839,
-      "language": "B (Formal Method)",
-      "license": null,
-      "last_commit": "2026-11-23T15:36:44Z",
-      "open_issues": 0,
+      "language": "JavaScript",
+      "license": "CC0-1.0",
+      "last_commit": "2026-12-30T16:02:49Z",
+      "open_issues": 1,
       "owner": "shurushetr",
       "repo": "awesome-snapmaker",
-      "stars": 161,
+      "stars": 162,
       "topics": [
         "awesome",
         "awesome-list"
       ]
     },
-    "original_repository_sha": "00231bd64c23c4ebe2c89bc881459cddc6564b84",
+    "original_repository_sha": "81ded418286fa6ccc0577f12cfa2eea448367794",
     "enhanced_repository": "enhansome/enhansome-snapmaker",
     "enhanced_repository_description": null,
     "title": "Awesome Snapmaker List with stars"

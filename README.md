@@ -1,6 +1,6 @@
 # Awesome Snapmaker List with stars
 
-![Hero Image](https://github.com/shurushetr/awesome-snapmaker/raw/main/images/Cropped_Lineup.jpg)
+![Hero Image](/images/Cropped_Lineup.jpg)
 
 A curated list of awesome Snapmaker resources, mods, and guides.
 
@@ -17,7 +17,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 ## Table of Contents
 
 * [ARTISAN](#artisan)
-* [J1/J1s](#j1/j1s)
+* [J1/J1s](#j1j1s)
 * [RAY](#ray)
 * [SM\_2.0](#sm_20)
 * [U1](#u1)
@@ -28,6 +28,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 ## ARTISAN
 
 ### CNC
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
 
 #### [Artisan Android App source code](https://github.com/Snapmaker/Snapmaker-Artisan-Screen-App) ⭐ 2 | 🐛 0 | 🌐 G-code | 📅 2026-08-07
 
@@ -205,7 +215,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of CNC Settings (Feeds and Rates)](https://awesome-sm-list.xyz/)
+#### [Collection of CNC Settings (Feeds and Rates)](https://awesome-sm-list.xyz/r/collection-of-cnc-settings-feeds-and-rates-21/)
 
 > | Material      | Operation |                    Tool                   | Tool RPM | Feed rate <br/> (mm/min) | Stepdown <br/> (mm) | Notes                                                                                                           | Source                                                                                 |
 > | ------------- | --------- | :---------------------------------------: | -------- | :----------------------: | :-----------------: | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -248,7 +258,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -391,7 +401,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -503,6 +513,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### FDM
 
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
+
 #### [Artisan Android App source code](https://github.com/Snapmaker/Snapmaker-Artisan-Screen-App) ⭐ 2 | 🐛 0 | 🌐 G-code | 📅 2026-08-07
 
 > Snapmaker finally published the source code for Artisan screen - we can go wild all the way now :)
@@ -513,7 +533,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 4 | 🌐 C++ | 📅 2026-12-02
+#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 5 | 🌐 C++ | 📅 2027-01-01
 
 > Design it. Slice it. Print it. All in one window — no export, no re-import, no round-trips.
 >
@@ -687,7 +707,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 369 | 🐛 18 | 🌐 Python | 📅 2025-09-07
+#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 368 | 🐛 18 | 🌐 Python | 📅 2025-09-07
 
 > Collection of test shapes with Cura plugin to really dial in your printer. You can use STLs out of Cura too.
 
@@ -787,12 +807,12 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/)
+#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/r/collection-of-3d-printing-settins-and-profiles-20/)
 
 > | Supported <br/> printers                                   | Slicer                   | Support for Dual extruder (DE) <br> Single extruder (SE) | Author                                                  | Profiles download link                                                                              | Link to publication post                                                                          | Notes                                                                                                                                                                                                     |
 > | ---------------------------------------------------------- | ------------------------ | :------------------------------------------------------: | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 96 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
-> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 27 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 97 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 28 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A350                                         | PrusaSlicer              |                            SE                            | [Snapmaker Team](https://forum.snapmaker.com/u/Edwin)   | [Google Drive](https://drive.google.com/open?id=1xfBgXZzwjKaeZ3iqscdpe2xosgFV03G0)                  | [Snapmaker Forum](https://forum.snapmaker.com/t/prusa-slicer-profile/5657/7)                      |                                                                                                                                                                                                           |
 > | Snapmaker J1/J1s                                           | PrusaSlicer              |                            N/A                           | [@leandrolima-nyc ](https://github.com/leandrolima-nyc) | [GitHub](https://github.com/leandrolima-nyc/SnapmakerJ1) ⭐ 23 \| 🐛 4 \| 🌐 G-code \| 📅 2024-03-06 | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A250                                         | PrusaSLicer              |                            DE                            | [@takeota](https://forum.snapmaker.com/u/takeota)       | [Snapmaker Forum](https://forum.snapmaker.com/uploads/short-url/dRORxfm5l4wQNFRicH3umRi72HV.zip)    | [Posted at Snapmaker Forum](https://forum.snapmaker.com/t/dual-extruder-and-prusaslicer/29792/62) | This is for A250, but Dual Extruder settings are easy to adopt for A350                                                                                                                                   |
@@ -876,7 +896,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -966,13 +986,13 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Tray generator](https://deckinabox.sgenoud.com/)
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
 
-> Make up any tray in a few minutes with or without lids.
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
 
 **Content Author:** sgenoud | **Added:** 2026-03-08
 
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -1026,7 +1046,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,638 | 🐛 19 | 📅 2025-01-01
+#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,647 | 🐛 19 | 📅 2025-01-01
 
 > NeverMore - Opensource closedloop activated carbon filtration system. Also check out other sizes in the same repository.
 
@@ -1249,7 +1269,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of Laser settings recommended by Community Members](n/a)
+#### [Collection of Laser settings recommended by Community Members](https://awesome-sm-list.xyz/r/collection-of-laser-settings-recommended-by-community-members-19/)
 
 > Air assist is recommended for any laser module you use. Some mods are listed in here.
 >
@@ -1312,7 +1332,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -1432,6 +1452,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
+
+***
+
 #### [Create boxes and more! - One site to rule them all](https://boxes.hackerspace-bamberg.de/)
 
 > One site to rule them all - amazing online vector generator for designing boxes, shelves, bins, patterns and much more for laser cutting.
@@ -1472,7 +1502,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
+#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
 
 > Made by Bleeptrack - Fr0zenSystem is a little snowflake generator. This version is optimized to be used with laser cutters but might also be used with pen or cutter plotters. The idea is to cut out two different layers that in combination form a nice snowflake shape.
 
@@ -1489,16 +1519,6 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Oliver Boorman | **Added:** 2026-03-08
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
-
-***
-
-#### [Paper box generator](https://deckinabox.sgenoud.com/)
-
-> Ever wanted to cut a foldable box?
-
-**Content Author:** Steve Genoud | **Added:** 2026-03-08
-
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -1574,7 +1594,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -1627,6 +1647,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 ## J1/J1s
 
 ### CNC
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
 
 #### [Kiri:Moto](https://grid.space/kiri/)
 
@@ -1688,7 +1718,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -1760,7 +1790,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -1822,7 +1852,27 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### FDM
 
-#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 4 | 🌐 C++ | 📅 2026-12-02
+#### [Image to 3MF - picture to multicolor 3MF in the browser](https://printaro-tools.com/convert/image-to-3mf)
+
+> Image to 3MF turns a picture into a multicolor 3MF in the browser. It reduces the picture to 2 to 6 colors and makes one part per color on a thin base, with a filament color stored per part, so the slicer sees separate parts to assign to toolheads. The picture is not uploaded and no account is needed. It is a general tool, not made for Snapmaker and not tested on a Snapmaker printer; the 3MF is a plain multi-part file.
+
+**Content Author:** Printaro Tools | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, U1, J1/J1s, UNIVERSAL, FDM, CREATE, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, Multi-color print, image to 3MF
+
+***
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
+
+#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 5 | 🌐 C++ | 📅 2027-01-01
 
 > Design it. Slice it. Print it. All in one window — no export, no re-import, no round-trips.
 >
@@ -1986,7 +2036,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 369 | 🐛 18 | 🌐 Python | 📅 2025-09-07
+#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 368 | 🐛 18 | 🌐 Python | 📅 2025-09-07
 
 > Collection of test shapes with Cura plugin to really dial in your printer. You can use STLs out of Cura too.
 
@@ -2086,12 +2136,12 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/)
+#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/r/collection-of-3d-printing-settins-and-profiles-20/)
 
 > | Supported <br/> printers                                   | Slicer                   | Support for Dual extruder (DE) <br> Single extruder (SE) | Author                                                  | Profiles download link                                                                              | Link to publication post                                                                          | Notes                                                                                                                                                                                                     |
 > | ---------------------------------------------------------- | ------------------------ | :------------------------------------------------------: | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 96 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
-> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 27 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 97 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 28 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A350                                         | PrusaSlicer              |                            SE                            | [Snapmaker Team](https://forum.snapmaker.com/u/Edwin)   | [Google Drive](https://drive.google.com/open?id=1xfBgXZzwjKaeZ3iqscdpe2xosgFV03G0)                  | [Snapmaker Forum](https://forum.snapmaker.com/t/prusa-slicer-profile/5657/7)                      |                                                                                                                                                                                                           |
 > | Snapmaker J1/J1s                                           | PrusaSlicer              |                            N/A                           | [@leandrolima-nyc ](https://github.com/leandrolima-nyc) | [GitHub](https://github.com/leandrolima-nyc/SnapmakerJ1) ⭐ 23 \| 🐛 4 \| 🌐 G-code \| 📅 2024-03-06 | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A250                                         | PrusaSLicer              |                            DE                            | [@takeota](https://forum.snapmaker.com/u/takeota)       | [Snapmaker Forum](https://forum.snapmaker.com/uploads/short-url/dRORxfm5l4wQNFRicH3umRi72HV.zip)    | [Posted at Snapmaker Forum](https://forum.snapmaker.com/t/dual-extruder-and-prusaslicer/29792/62) | This is for A250, but Dual Extruder settings are easy to adopt for A350                                                                                                                                   |
@@ -2205,7 +2255,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2295,13 +2345,13 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Tray generator](https://deckinabox.sgenoud.com/)
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
 
-> Make up any tray in a few minutes with or without lids.
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
 
 **Content Author:** sgenoud | **Added:** 2026-03-08
 
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -2325,7 +2375,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,638 | 🐛 19 | 📅 2025-01-01
+#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,647 | 🐛 19 | 📅 2025-01-01
 
 > NeverMore - Opensource closedloop activated carbon filtration system. Also check out other sizes in the same repository.
 
@@ -2417,7 +2467,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2444,6 +2494,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Snapmaker | **Added:** 2026-03-08
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, UNIVERSAL, FDM, LASER, CNC, ROTARY, COMBINED, DISCUSSION, OFFICIAL, Official Communities
+
+***
+
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -2479,7 +2539,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2594,7 +2654,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2697,7 +2757,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2799,7 +2859,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -2826,6 +2886,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Snapmaker | **Added:** 2026-03-08
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, UNIVERSAL, FDM, LASER, CNC, ROTARY, COMBINED, DISCUSSION, OFFICIAL, Official Communities
+
+***
+
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -2988,7 +3058,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of Laser settings recommended by Community Members](n/a)
+#### [Collection of Laser settings recommended by Community Members](https://awesome-sm-list.xyz/r/collection-of-laser-settings-recommended-by-community-members-19/)
 
 > Air assist is recommended for any laser module you use. Some mods are listed in here.
 >
@@ -3061,7 +3131,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -3161,6 +3231,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
+
+***
+
 #### [Create boxes and more! - One site to rule them all](https://boxes.hackerspace-bamberg.de/)
 
 > One site to rule them all - amazing online vector generator for designing boxes, shelves, bins, patterns and much more for laser cutting.
@@ -3201,7 +3281,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
+#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
 
 > Made by Bleeptrack - Fr0zenSystem is a little snowflake generator. This version is optimized to be used with laser cutters but might also be used with pen or cutter plotters. The idea is to cut out two different layers that in combination form a nice snowflake shape.
 
@@ -3218,16 +3298,6 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Oliver Boorman | **Added:** 2026-03-08
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
-
-***
-
-#### [Paper box generator](https://deckinabox.sgenoud.com/)
-
-> Ever wanted to cut a foldable box?
-
-**Content Author:** Steve Genoud | **Added:** 2026-03-08
-
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -3273,7 +3343,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -3306,6 +3376,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 ## SM\_2.0
 
 ### CNC
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
 
 #### [TopoMiller - Transform Any Landscape Into CNC Relief Carvings](https://www.topomiller.com/)
 
@@ -3353,7 +3433,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Stiffy Kit by CTZcnc](https://github.com/christopz/snapmakerstiffy) ⭐ 20 | 🐛 0 | 📅 2024-09-25
+#### [Snapmaker Stiffy Kit by CTZcnc](https://github.com/christopz/snapmakerstiffy) ⭐ 21 | 🐛 0 | 📅 2024-09-25
 
 > Make Snapmaker rigid for heavy load cnc work - Design by
 
@@ -3363,7 +3443,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Fusion360 Post Processor](https://github.com/nunorvoliveira/snapmaker-2.0/tree/main/Fusion%20360) ⭐ 59 | 🐛 7 | 🌐 JavaScript | 📅 2026-08-13
+#### [Fusion360 Post Processor](https://github.com/nunorvoliveira/snapmaker-2.0/tree/main/Fusion%20360) ⭐ 60 | 🐛 7 | 🌐 JavaScript | 📅 2026-08-13
 
 > Fusion360 postprocessor for machines in Snapmaker 2.0 family.
 
@@ -3383,7 +3463,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [CNC postprocessors for Snapmaker](https://github.com/Snapmaker/snapmaker_cnc_post_process) ⭐ 52 | 🐛 16 | 🌐 Component Pascal | 📅 2024-05-02
+#### [CNC postprocessors for Snapmaker](https://github.com/Snapmaker/snapmaker_cnc_post_process) ⭐ 53 | 🐛 17 | 🌐 Component Pascal | 📅 2024-05-02
 
 > Collection of developed by @whimsycwd - post processing tools.
 > Support for Fusion360 / FreeCAD / ArtCAM / Aspire / Vcarve.
@@ -3644,7 +3724,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of CNC Settings (Feeds and Rates)](https://awesome-sm-list.xyz/)
+#### [Collection of CNC Settings (Feeds and Rates)](https://awesome-sm-list.xyz/r/collection-of-cnc-settings-feeds-and-rates-21/)
 
 > | Material      | Operation |                    Tool                   | Tool RPM | Feed rate <br/> (mm/min) | Stepdown <br/> (mm) | Notes                                                                                                           | Source                                                                                 |
 > | ------------- | --------- | :---------------------------------------: | -------- | :----------------------: | :-----------------: | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -3687,7 +3767,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -3767,7 +3847,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [PCB milling process](https://github.com/tommy-vaux/Snapmaker_2_PCB_Milling_Process) ⭐ 13 | 🐛 0 | 🌐 G-code | 📅 2023-10-20
+#### [PCB milling process](https://github.com/tommy-vaux/Snapmaker_2_PCB_Milling_Process) ⭐ 14 | 🐛 0 | 🌐 G-code | 📅 2023-10-20
 
 > Detailed write-up by tommy-vaux about PCB milling process.
 
@@ -3817,7 +3897,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](snapmaker.com)
+#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](https://github.com/shurushetr/awesome-snapmaker/tree/main/images/Snapmaker_Parts/SP_2.0/LCD_Connector)
 
 > The following table was complied based on images shared by Snapmaker Team. You can find the images after the table.
 >
@@ -3971,7 +4051,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -4123,7 +4203,27 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### FDM
 
-#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 4 | 🌐 C++ | 📅 2026-12-02
+#### [Image to 3MF - picture to multicolor 3MF in the browser](https://printaro-tools.com/convert/image-to-3mf)
+
+> Image to 3MF turns a picture into a multicolor 3MF in the browser. It reduces the picture to 2 to 6 colors and makes one part per color on a thin base, with a filament color stored per part, so the slicer sees separate parts to assign to toolheads. The picture is not uploaded and no account is needed. It is a general tool, not made for Snapmaker and not tested on a Snapmaker printer; the 3MF is a plain multi-part file.
+
+**Content Author:** Printaro Tools | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, U1, J1/J1s, UNIVERSAL, FDM, CREATE, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, Multi-color print, image to 3MF
+
+***
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
+
+#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 5 | 🌐 C++ | 📅 2027-01-01
 
 > Design it. Slice it. Print it. All in one window — no export, no re-import, no round-trips.
 >
@@ -4337,7 +4437,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 369 | 🐛 18 | 🌐 Python | 📅 2025-09-07
+#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 368 | 🐛 18 | 🌐 Python | 📅 2025-09-07
 
 > Collection of test shapes with Cura plugin to really dial in your printer. You can use STLs out of Cura too.
 
@@ -4597,12 +4697,12 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/)
+#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/r/collection-of-3d-printing-settins-and-profiles-20/)
 
 > | Supported <br/> printers                                   | Slicer                   | Support for Dual extruder (DE) <br> Single extruder (SE) | Author                                                  | Profiles download link                                                                              | Link to publication post                                                                          | Notes                                                                                                                                                                                                     |
 > | ---------------------------------------------------------- | ------------------------ | :------------------------------------------------------: | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 96 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
-> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 27 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 97 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 28 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A350                                         | PrusaSlicer              |                            SE                            | [Snapmaker Team](https://forum.snapmaker.com/u/Edwin)   | [Google Drive](https://drive.google.com/open?id=1xfBgXZzwjKaeZ3iqscdpe2xosgFV03G0)                  | [Snapmaker Forum](https://forum.snapmaker.com/t/prusa-slicer-profile/5657/7)                      |                                                                                                                                                                                                           |
 > | Snapmaker J1/J1s                                           | PrusaSlicer              |                            N/A                           | [@leandrolima-nyc ](https://github.com/leandrolima-nyc) | [GitHub](https://github.com/leandrolima-nyc/SnapmakerJ1) ⭐ 23 \| 🐛 4 \| 🌐 G-code \| 📅 2024-03-06 | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A250                                         | PrusaSLicer              |                            DE                            | [@takeota](https://forum.snapmaker.com/u/takeota)       | [Snapmaker Forum](https://forum.snapmaker.com/uploads/short-url/dRORxfm5l4wQNFRicH3umRi72HV.zip)    | [Posted at Snapmaker Forum](https://forum.snapmaker.com/t/dual-extruder-and-prusaslicer/29792/62) | This is for A250, but Dual Extruder settings are easy to adopt for A350                                                                                                                                   |
@@ -4686,7 +4786,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -4746,7 +4846,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [3D Chameleon for multicolor prints with Snapmaker 2.0 and single extruder](https://github.com/shurushetr/3DChameleon_Snapmaker_2.0) ⭐ 4 | 🐛 0 | 🌐 G-code | 📅 2024-09-23
+#### [3D Chameleon for multicolor prints with Snapmaker 2.0 and single extruder](https://github.com/shurushetr/3DChameleon_Snapmaker_2.0) ⭐ 5 | 🐛 0 | 🌐 G-code | 📅 2024-09-23
 
 > REPO plus forum topic for discussion
 
@@ -4816,13 +4916,13 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Tray generator](https://deckinabox.sgenoud.com/)
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
 
-> Make up any tray in a few minutes with or without lids.
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
 
 **Content Author:** sgenoud | **Added:** 2026-03-08
 
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -4906,7 +5006,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](snapmaker.com)
+#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](https://github.com/shurushetr/awesome-snapmaker/tree/main/images/Snapmaker_Parts/SP_2.0/LCD_Connector)
 
 > The following table was complied based on images shared by Snapmaker Team. You can find the images after the table.
 >
@@ -4997,7 +5097,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,638 | 🐛 19 | 📅 2025-01-01
+#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,647 | 🐛 19 | 📅 2025-01-01
 
 > NeverMore - Opensource closedloop activated carbon filtration system. Also check out other sizes in the same repository.
 
@@ -5431,7 +5531,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of Laser settings recommended by Community Members](n/a)
+#### [Collection of Laser settings recommended by Community Members](https://awesome-sm-list.xyz/r/collection-of-laser-settings-recommended-by-community-members-19/)
 
 > Air assist is recommended for any laser module you use. Some mods are listed in here.
 >
@@ -5494,7 +5594,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -5674,6 +5774,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
+
+***
+
 #### [Create boxes and more! - One site to rule them all](https://boxes.hackerspace-bamberg.de/)
 
 > One site to rule them all - amazing online vector generator for designing boxes, shelves, bins, patterns and much more for laser cutting.
@@ -5714,7 +5824,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
+#### [Snowflakes generator](https://github.com/bleeptrack/fr0zen-system-laser) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2022-12-12
 
 > Made by Bleeptrack - Fr0zenSystem is a little snowflake generator. This version is optimized to be used with laser cutters but might also be used with pen or cutter plotters. The idea is to cut out two different layers that in combination form a nice snowflake shape.
 
@@ -5731,16 +5841,6 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Oliver Boorman | **Added:** 2026-03-08
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
-
-***
-
-#### [Paper box generator](https://deckinabox.sgenoud.com/)
-
-> Ever wanted to cut a foldable box?
-
-**Content Author:** Steve Genoud | **Added:** 2026-03-08
-
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, RAY, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -5774,7 +5874,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](snapmaker.com)
+#### [Snapmaker 2.0 LCD Pinout - if the plug is borken](https://github.com/shurushetr/awesome-snapmaker/tree/main/images/Snapmaker_Parts/SP_2.0/LCD_Connector)
 
 > The following table was complied based on images shared by Snapmaker Team. You can find the images after the table.
 >
@@ -5907,7 +6007,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -5991,6 +6091,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### CNC
 
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
+
 #### [Kiri:Moto](https://grid.space/kiri/)
 
 > 3DP/Laser/CNC slicer in browser. It has some unique features, like slicing the model in layers for laser cutting
@@ -6031,7 +6141,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -6083,7 +6193,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -6115,6 +6225,26 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### FDM
 
+#### [Image to 3MF - picture to multicolor 3MF in the browser](https://printaro-tools.com/convert/image-to-3mf)
+
+> Image to 3MF turns a picture into a multicolor 3MF in the browser. It reduces the picture to 2 to 6 colors and makes one part per color on a thin base, with a filament color stored per part, so the slicer sees separate parts to assign to toolheads. The picture is not uploaded and no account is needed. It is a general tool, not made for Snapmaker and not tested on a Snapmaker printer; the 3MF is a plain multi-part file.
+
+**Content Author:** Printaro Tools | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, U1, J1/J1s, UNIVERSAL, FDM, CREATE, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, Multi-color print, image to 3MF
+
+***
+
+#### [Image to STL: printable relief from a picture](https://shapeweld.com/tools/image-to-stl)
+
+> Turns a picture into a flat relief you can print or carve. Bright areas stand high, dark areas stay low. You set the width in mm, the base and the relief height, then download an STL or 3MF. It runs in the browser and the picture is not uploaded. No account. I work on the site.
+
+**Content Author:** Shapeweld | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CNC, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, relief, height map, image to STL
+
+***
+
 #### [Printer Tools — Snapmaker U1 monitoring and control app](https://printertools.app/compatibility/snapmaker-u1)
 
 > Printer Tools is a native iOS, Android, and macOS dashboard for the Snapmaker U1. It connects over the local network to original or paxx12 firmware and shows print progress, up to four toolheads, the live camera, files, and print history. It can pause, resume, or stop jobs. Developed by FixoLab; the app also supports other printer brands.
@@ -6125,7 +6255,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [BMCU-Klipper - Snapmaker U1](https://github.com/jarczakpawel/BMCU-Klipper) ⭐ 91 | 🐛 5 | 🌐 Python | 📅 2026-11-30
+#### [BMCU-Klipper - Snapmaker U1](https://github.com/jarczakpawel/BMCU-Klipper) ⭐ 107 | 🐛 10 | 🌐 Python | 📅 2026-11-30
 
 > Dedicated BMCU integration for the four-head Snapmaker U1.
 >
@@ -6137,7 +6267,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [SnapCon - U1 Print Farm Management Solution](https://github.com/ezeitoun/SnapCon) ⭐ 20 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-30
+#### [SnapCon - U1 Print Farm Management Solution](https://github.com/ezeitoun/SnapCon) ⭐ 24 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-26
 
 > SnapCon is a local-first fleet management platform built primarily for Snapmaker U1 print farms.
 >
@@ -6151,10 +6281,10 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [FOrcaSlicer — Flexible OrcaSlicer](https://github.com/jiyang1018/FOrcaSlicer) ⭐ 64 | 🐛 9 | 🌐 C++ | 📅 2026-10-16
+#### [FOrcaSlicer — Flexible OrcaSlicer](https://github.com/jiyang1018/FOrcaSlicer) ⭐ 74 | 🐛 13 | 🌐 C++ | 📅 2026-10-16
 
 > FOrcaSlicer — Flexible OrcaSlicer
-> A fork of [Snapmaker OrcaSlicer](https://github.com/Snapmaker/OrcaSlicer) ⭐ 309 | 🐛 307 | 🌐 C++ | 📅 2026-12-02 for the Snapmaker U1, built on one idea: the U1 has four independent heads, so stop making them all do the same job. Give each head its own nozzle size, line width, and speed — a fine nozzle on the visible outer wall, coarser nozzles on everything behind it — and you spend precision where it shows and speed where it doesn't. It also adds a Color Patch pipeline that prints a painted surface...
+> A fork of [Snapmaker OrcaSlicer](https://github.com/Snapmaker/OrcaSlicer) ⭐ 341 | 🐛 342 | 🌐 C++ | 📅 2027-01-01 for the Snapmaker U1, built on one idea: the U1 has four independent heads, so stop making them all do the same job. Give each head its own nozzle size, line width, and speed — a fine nozzle on the visible outer wall, coarser nozzles on everything behind it — and you spend precision where it shows and speed where it doesn't. It also adds a Color Patch pipeline that prints a painted surface...
 
 **Content Author:** jiyang1018 | **Added:** 2026-08-01
 
@@ -6162,7 +6292,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 4 | 🌐 C++ | 📅 2026-12-02
+#### [snaporca-cad - Snapmaker Orca with CAD](https://github.com/tommasobbianchi/snaporca-cad) ⭐ 65 | 🐛 5 | 🌐 C++ | 📅 2027-01-01
 
 > Design it. Slice it. Print it. All in one window — no export, no re-import, no round-trips.
 >
@@ -6174,7 +6304,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [OrcaSlicer-ImageMap - Print an image using Overhang Modulation tech (vertical hueforge)](https://github.com/sentientstardust-dev/OrcaSlicer-ImageMap) ⭐ 160 | 🐛 0 | 🌐 C++ | 📅 2026-08-01
+#### [OrcaSlicer-ImageMap - Print an image using Overhang Modulation tech (vertical hueforge)](https://github.com/sentientstardust-dev/OrcaSlicer-ImageMap) ⭐ 162 | 🐛 0 | 🌐 C++ | 📅 2026-08-01
 
 > Apply image to the surface of your print!
 >
@@ -6198,7 +6328,19 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Black Box Dual PWM Fan Mod](https://github.com/WilliamTheMaker/BuildMyOwnBlackBox_for_Snapmaker_U1) ⭐ 19 | 🐛 3 | 📅 2026-09-25
+#### [LED Mod for Snapmaker U1 to get better lights in DIY top cover](https://www.reddit.com/r/snapmaker/comments/1u5gj2m/comment/orkx2be/)
+
+> This mod allows to connect additional LED Strip to the built in supply.
+>
+> <img width="959" height="848" alt="Image" src="https://github.com/user-attachments/assets/2648c94c-c0dd-4c2c-a423-afc1d4ba8a65" />
+
+**Content Author:** sfernan888 | **Added:** 2026-07-28
+
+**Tags:** ADVANCED, FREE, U1, FDM, MODS, UNOFFICIAL, LED Mod, DIY
+
+***
+
+#### [Black Box Dual PWM Fan Mod](https://github.com/WilliamTheMaker/BuildMyOwnBlackBox_for_Snapmaker_U1) ⭐ 21 | 🐛 3 | 📅 2026-09-25
 
 > A custom Snapmaker U1 project to build my own external Black Box for dual PWM fan control, based on reverse-engineering the U1 purifier firmware path.
 >
@@ -6212,7 +6354,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Spoolman - Keep track of your inventory of 3D-printer filament spools.](https://github.com/Donkie/Spoolman) ⭐ 3,121 | 🐛 187 | 🌐 Python | 📅 2026-11-30
+#### [Spoolman - Keep track of your inventory of 3D-printer filament spools.](https://github.com/Donkie/Spoolman) ⭐ 3,268 | 🐛 240 | 🌐 Python | 📅 2027-01-01
 
 > Spoolman is a self-hosted web service designed to help you efficiently manage your 3D printer filament spools and monitor their usage. It acts as a centralized database that seamlessly integrates with popular 3D printing software like [OctoPrint](https://octoprint.org/) and [Klipper](https://www.klipper3d.org/)/[Moonraker](https://moonraker.readthedocs.io/en/latest/). When connected, it automatically updates spool weights as printing progresses, giving you real-time insights into filament usage.
 
@@ -6236,7 +6378,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [DitherForge - Convert textured 3D models into multi-color 3D-printable files for multi-filament printers.](https://github.com/rtwfroody/ditherforge) ⭐ 58 | 🐛 0 | 🌐 Go | 📅 2026-07-30
+#### [DitherForge - Convert textured 3D models into multi-color 3D-printable files for multi-filament printers.](https://github.com/rtwfroody/ditherforge) ⭐ 62 | 🐛 0 | 🌐 Go | 📅 2027-01-01
 
 > <img width="1357" height="823" alt="Image" src="https://github.com/user-attachments/assets/f0b51249-5a3a-45ae-869d-86823ea3c998" />
 
@@ -6327,7 +6469,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 #### [FullSpectrum Speed Palettes](https://www.printables.com/model/1654016-fullspectrum-speed-palettes)
 
-> A reduced-palette design based on the experience of [jusdisgi on Maker World](https://makerworld.com/en/@jusdisgi) and me which we consider optimized for quick-testing the blending of filament colors using the [FullSpectrum fork of Snapmaker Orca slicer by ratdoux](https://github.com/ratdoux/OrcaSlicer-FullSpectrum) ⭐ 781 | 🐛 47 | 🌐 C++ | 📅 2026-11-06. Early versions of which were explained and shown in detail in [Part 2 (Ch. 4.1) of our deep dive](https://youtu.be/tKfpaVk8jEw?t=917) into FullSpectrum color layer stacking.
+> A reduced-palette design based on the experience of [jusdisgi on Maker World](https://makerworld.com/en/@jusdisgi) and me which we consider optimized for quick-testing the blending of filament colors using the [FullSpectrum fork of Snapmaker Orca slicer by ratdoux](https://github.com/ratdoux/OrcaSlicer-FullSpectrum) ⭐ 789 | 🐛 48 | 🌐 C++ | 📅 2026-11-06. Early versions of which were explained and shown in detail in [Part 2 (Ch. 4.1) of our deep dive](https://youtu.be/tKfpaVk8jEw?t=917) into FullSpectrum color layer stacking.
 >
 > The pu...
 
@@ -6337,10 +6479,10 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [multiACE](https://github.com/decay71/multiACE) ⭐ 235 | 🐛 19 | 🌐 Python | 📅 2026-12-02
+#### [multiACE](https://github.com/decay71/multiACE) ⭐ 280 | 🐛 9 | 🌐 Python | 📅 2026-12-30
 
 > What is multiACE?
-> multiACE extends the [SnapACE](https://github.com/BlackFrogKok/SnapACE) ⭐ 91 | 🐛 12 | 🌐 Python | 📅 2026-03-11 software to support multiple ACE Pro units on a single Snapmaker U1 printer. Switch between ACE units to use different filament sets - for example, PLA on ACE 0 and PETG on ACE 1 - without physically swapping spools.
+> multiACE extends the [SnapACE](https://github.com/BlackFrogKok/SnapACE) ⭐ 89 | 🐛 12 | 🌐 Python | 📅 2026-03-11 software to support multiple ACE Pro units on a single Snapmaker U1 printer. Switch between ACE units to use different filament sets - for example, PLA on ACE 0 and PETG on ACE 1 - without physically swapping spools.
 >
 > Typical Workflow
 > Single Material (e.g. PLA on ACE 0)
@@ -6399,7 +6541,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [mUlt1ACE - use multiple AcePRO units with Snapmaker U1](https://github.com/decay71/mUlt1ACE) ⭐ 17 | 🐛 0 | 📅 2026-04-30
+#### [mUlt1ACE - use multiple AcePRO units with Snapmaker U1](https://github.com/decay71/mUlt1ACE) ⭐ 16 | 🐛 0 | 📅 2026-04-30
 
 > multiACE extends the [SnapACE](https://awesome-sm-list.xyz/r/snapace-anycubic-ace-pro-with-the-snapmaker-u1-38/) software to support multiple ACE Pro units on a single Snapmaker U1 printer. Switch between ACE units to use different filament sets - for example, PLA on ACE 0 and PETG on ACE 1 - without physically swapping spools.
 
@@ -6480,7 +6622,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker U1 - Research Documentation](https://github.com/Snapmaker-U1-Extended-Firmware/Snapmaker-U1-Research) ⭐ 11 | 🐛 1 | 📅 2025-12-05
+#### [Snapmaker U1 - Research Documentation](https://github.com/Snapmaker-U1-Extended-Firmware/Snapmaker-U1-Research) ⭐ 10 | 🐛 1 | 📅 2025-12-05
 
 > This repository contains reverse engineering research and technical documentation for the Snapmaker U1 3D printer. The documentation is derived from analyzing the printer's firmware, configuration files, and Klipper source code.
 >
@@ -6502,7 +6644,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [SnapACE - Anycubic ACE PRO with the Snapmaker U1](https://github.com/BlackFrogKok/SnapAce) ⭐ 91 | 🐛 12 | 🌐 Python | 📅 2026-03-11
+#### [SnapACE - Anycubic ACE PRO with the Snapmaker U1](https://github.com/BlackFrogKok/SnapAce) ⭐ 89 | 🐛 12 | 🌐 Python | 📅 2026-03-11
 
 > This project provides integration of the Anycubic ACE PRO with the Snapmaker U1 printer as a filament storage. Using [PAXX12 custom firmware](https://awesome-sm-list.xyz/#paxx12-firmware-for-snapmaerk-u1-7).
 
@@ -6512,7 +6654,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Convert 3MF files from Bambu format to Snapmaker Orca format for U1](https://github.com/josuanbn/bl2u1) ⭐ 83 | 🐛 6 | 🌐 HTML | 📅 2026-04-07
+#### [Convert 3MF files from Bambu format to Snapmaker Orca format for U1](https://github.com/josuanbn/bl2u1) ⭐ 87 | 🐛 7 | 🌐 HTML | 📅 2026-04-07
 
 > Free web tool that converts Bambu Lab .3mf projects to Snapmaker U1 format, preserving your multi-color painting work. You can selfhost it locally!
 > **Features**
@@ -6607,7 +6749,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 369 | 🐛 18 | 🌐 Python | 📅 2025-09-07
+#### [Calibration shapes](https://github.com/5axes/Calibration-Shapes) ⭐ 368 | 🐛 18 | 🌐 Python | 📅 2025-09-07
 
 > Collection of test shapes with Cura plugin to really dial in your printer. You can use STLs out of Cura too.
 
@@ -6707,12 +6849,12 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/)
+#### [Collection of 3D Printing Settings and Profiles](https://awesome-sm-list.xyz/r/collection-of-3d-printing-settins-and-profiles-20/)
 
 > | Supported <br/> printers                                   | Slicer                   | Support for Dual extruder (DE) <br> Single extruder (SE) | Author                                                  | Profiles download link                                                                              | Link to publication post                                                                          | Notes                                                                                                                                                                                                     |
 > | ---------------------------------------------------------- | ------------------------ | :------------------------------------------------------: | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 96 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
-> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 27 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350                                         | Ulltimaker Cura          |                            SE                            | [@Kaouthia](https://github.com/Kaouthia)                | [GitHub](https://github.com/Kaouthia/Snapmaker-2) ⭐ 97 \| 🐛 0 \| 📅 2025-03-29                     | N/A                                                                                               |                                                                                                                                                                                                           |
+> | Snapmaker 2.0 A350 <br> Snapmaker 2.0 A250                 | PrusaSlicer              |                            SE                            | [@mrworf](https://forum.snapmaker.com/u/MrWorf)         | [GitHub](https://github.com/mrworf/snapmaker-prusa) ⭐ 28 \| 🐛 3 \| 📅 2021-07-11                   | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A350                                         | PrusaSlicer              |                            SE                            | [Snapmaker Team](https://forum.snapmaker.com/u/Edwin)   | [Google Drive](https://drive.google.com/open?id=1xfBgXZzwjKaeZ3iqscdpe2xosgFV03G0)                  | [Snapmaker Forum](https://forum.snapmaker.com/t/prusa-slicer-profile/5657/7)                      |                                                                                                                                                                                                           |
 > | Snapmaker J1/J1s                                           | PrusaSlicer              |                            N/A                           | [@leandrolima-nyc ](https://github.com/leandrolima-nyc) | [GitHub](https://github.com/leandrolima-nyc/SnapmakerJ1) ⭐ 23 \| 🐛 4 \| 🌐 G-code \| 📅 2024-03-06 | N/A                                                                                               |                                                                                                                                                                                                           |
 > | Snapmaker 2.0 A250                                         | PrusaSLicer              |                            DE                            | [@takeota](https://forum.snapmaker.com/u/takeota)       | [Snapmaker Forum](https://forum.snapmaker.com/uploads/short-url/dRORxfm5l4wQNFRicH3umRi72HV.zip)    | [Posted at Snapmaker Forum](https://forum.snapmaker.com/t/dual-extruder-and-prusaslicer/29792/62) | This is for A250, but Dual Extruder settings are easy to adopt for A350                                                                                                                                   |
@@ -6756,9 +6898,9 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Full Spectrum layer blending with OrcaSlicer Fork](https://github.com/ratdoux/OrcaSlicer-FullSpectrum) ⭐ 781 | 🐛 47 | 🌐 C++ | 📅 2026-11-06
+#### [Full Spectrum layer blending with OrcaSlicer Fork](https://github.com/ratdoux/OrcaSlicer-FullSpectrum) ⭐ 789 | 🐛 48 | 🌐 C++ | 📅 2026-11-06
 
-> <img src="images/Cards_Files/id-full-spectrum-layer-blending-with-orcaslicer-fork-12/1.jpg" alt="Mug" class="float-right" />
+> <img src="/images/Cards_Files/id-full-spectrum-layer-blending-with-orcaslicer-fork-12/1.jpg" alt="Mug" class="float-right" />
 > Full Spectrum is an open source slicer for FDM printers based on 
 > Snapmaker Orca and OrcaSlicer, optimized for Snapmaker's U1 multi-color 3D 
 > printer with independent tool heads. This fork adds support for virtual 
@@ -6829,7 +6971,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -6919,13 +7061,13 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Tray generator](https://deckinabox.sgenoud.com/)
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
 
-> Make up any tray in a few minutes with or without lids.
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
 
 **Content Author:** sgenoud | **Added:** 2026-03-08
 
-**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, FDM, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
 
 ***
 
@@ -6949,7 +7091,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,638 | 🐛 19 | 📅 2025-01-01
+#### [DIY Fumes Filtration system - NeverMore](https://github.com/nevermore3d/Nevermore_Micro) ⭐ 1,647 | 🐛 19 | 📅 2025-01-01
 
 > NeverMore - Opensource closedloop activated carbon filtration system. Also check out other sizes in the same repository.
 
@@ -6966,20 +7108,6 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 **Content Author:** Snapmaker | **Added:** 2026-03-07
 
 **Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, UNIVERSAL, FDM, ARTICLE, OFFICIAL, Academy
-
-***
-
-### General
-
-#### [LED Mod for Snapmaker U1 to get better lights in DIY top cover](https://www.reddit.com/r/snapmaker/comments/1u5gj2m/comment/orkx2be/)
-
-> This mod allows to connect additional LED Strip to the built in supply.
->
-> <img width="959" height="848" alt="Image" src="https://github.com/user-attachments/assets/2648c94c-c0dd-4c2c-a423-afc1d4ba8a65" />
-
-**Content Author:** sfernan888 | **Added:** 2026-07-28
-
-**Tags:** ADVANCED, FREE, U1, MODS, UNOFFICIAL, LED Mod, DIY
 
 ***
 
@@ -7035,7 +7163,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7065,6 +7193,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
+#### [Tray & Paper Box Generator (Deck in a Box)](https://deckinabox.sgenoud.com/)
+
+> Generate custom 3D-printable trays (with or without lids) and foldable cardboard or paper boxes in minutes.
+
+**Content Author:** sgenoud | **Added:** 2026-03-08
+
+**Tags:** BEGINNER, FREE, SM\_2.0, ARTISAN, U1, J1/J1s, RAY, FDM, LASER, CREATE, DOWNLOAD, ONLINE TOOL, UNOFFICIAL, CARDBOARD
+
+***
+
 ### ROTARY
 
 #### [Autodesk Fusion360](https://www.autodesk.com/products/fusion-360/personal-form)
@@ -7077,7 +7215,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7111,6 +7249,16 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### CNC
 
+#### [STL2STEP converter - Universal STL (mesh) to STEP (B-Rep solid) conversion engine.](https://github.com/BlinkingSun/stl2step) ⭐ 400 | 🐛 2 | 🌐 C++ | 📅 2026-11-10
+
+> Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...
+
+**Content Author:** BlinkingSun | **Added:** 2026-11-23
+
+**Tags:** BEGINNER, FREE, UNIVERSAL, FDM, CNC, ONLINE TOOL, UNOFFICIAL, Converter
+
+***
+
 #### [Autodesk Fusion360](https://www.autodesk.com/products/fusion-360/personal-form)
 
 > CAD system. CNC toolpath generating. 3D Modeling.
@@ -7131,7 +7279,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7203,7 +7351,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7295,6 +7443,56 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ### FDM
 
+#### [How to quote a multi-part FDM print order (worked example and offline checker)](https://github.com/masa2codex/fdm-quote-worked-example) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-03
+
+> A worked quote for a 21-piece FDM order, with a free two-page PDF and a Python checker. Use slicer weights and times to account for partial plates, expected reprints, labor and order fees. The example shows break-even and target prices. No printer connection, sign-in or customer STL upload is required. We wrote the guide at Benchfold Studio. The README discloses our optional paid spreadsheet.
+
+**Content Author:** Benchfold Studio | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, UNIVERSAL, FDM, ARTICLE, DOWNLOAD, UNOFFICIAL, Print Farm Management, Quoting, Cost Estimation
+
+***
+
+#### [STLWorkbench - Free Local Browser STL Editor, Repair & Model Splitter](https://stlworkbench.com/)
+
+> Free, no-login browser pre-slicer toolkit for 3D printing (runs 100% locally with zero file uploads). Includes millimeter scaling, lay-flat orientation, surface measurement, capped plane cropping, manifold mesh repair with 3D hole highlighting, oversized model splitting for Snapmaker build plates (with alignment dowels/pegs), and lossless 3MF <-> Binary STL conversion.
+
+**Content Author:** STLWorkbench | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, UNIVERSAL, FDM, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, STL, 3MF, mesh repair, model splitter, pre-slicer
+
+***
+
+#### [Image to 3MF - picture to multicolor 3MF in the browser](https://printaro-tools.com/convert/image-to-3mf)
+
+> Image to 3MF turns a picture into a multicolor 3MF in the browser. It reduces the picture to 2 to 6 colors and makes one part per color on a thin base, with a filament color stored per part, so the slicer sees separate parts to assign to toolheads. The picture is not uploaded and no account is needed. It is a general tool, not made for Snapmaker and not tested on a Snapmaker printer; the 3MF is a plain multi-part file.
+
+**Content Author:** Printaro Tools | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, SM\_2.0, U1, J1/J1s, UNIVERSAL, FDM, CREATE, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, Multi-color print, image to 3MF
+
+***
+
+#### [Gridfinity Gen: free browser generator for Gridfinity bins and baseplates](https://gridfinitygen.com/)
+
+> Gridfinity Gen is a free browser generator for Gridfinity bins and baseplates, built on ostat's Gridfinity Extended OpenSCAD library. Set the size in grid units or millimetres, check it in 3D and download the STL. The drawer planner sizes a baseplate to a real drawer and splits it to fit your print bed. No account and no OpenSCAD install.
+
+**Content Author:** Gridfinity Gen | **Added:** 2026-12-27
+
+**Tags:** BEGINNER, FREE, UNIVERSAL, FDM, ONLINE TOOL, UNOFFICIAL, UNOFFICIAL, Gridfinity, storage, generator, STL
+
+***
+
+#### [STL2STEP converter - Universal STL (mesh) to STEP (B-Rep solid) conversion engine.](https://github.com/BlinkingSun/stl2step) ⭐ 400 | 🐛 2 | 🌐 C++ | 📅 2026-11-10
+
+> Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...
+
+**Content Author:** BlinkingSun | **Added:** 2026-11-23
+
+**Tags:** BEGINNER, FREE, UNIVERSAL, FDM, CNC, ONLINE TOOL, UNOFFICIAL, Converter
+
+***
+
 #### [Add Color Gradient to and 3MF file!](https://studioymr.com/colorizer/)
 
 > Browser-based editor that lets you design multicolor gradients directly from 3MF files.
@@ -7345,7 +7543,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7415,18 +7613,6 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-### General
-
-#### [STL2STEP converter - Universal STL (mesh) to STEP (B-Rep solid) conversion engine.](https://github.com/BlinkingSun/stl2step) ⭐ 387 | 🐛 2 | 🌐 C++ | 📅 2026-11-10
-
-> Geometry definition — what converts well. stl2step works best on purely geometric shapes: parts built from planes, cylinders, arcs, fillets and other analytic surfaces — the kind of geometry a CAD kernel authored in the first place. Organic, freeform, sculpted or 3D-scanned meshes still convert and still produce a valid solid, but their curved surfaces stay faceted, because a parametric surface can only be recovered where one actually existed. The set of shapes recognised analytically is getting...
-
-**Content Author:** BlinkingSun | **Added:** 2026-11-23
-
-**Tags:** BEGINNER, FREE, UNIVERSAL, ONLINE TOOL, UNOFFICIAL, Converter
-
-***
-
 ### LASER
 
 #### [Autodesk Fusion360](https://www.autodesk.com/products/fusion-360/personal-form)
@@ -7459,7 +7645,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7521,7 +7707,7 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-#### [Snapmaker Forum](forum.snapmaker.com)
+#### [Snapmaker Forum](https://forum.snapmaker.com/)
 
 > Official Community from Snapmaker
 
@@ -7563,4 +7749,4 @@ Maintained by [Maintainers](https://github.com/shurushetr/awesome-snapmaker/grap
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
